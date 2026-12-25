@@ -3,5 +3,5 @@
 This is a basic Rails application contener base image. 
 
 ## Base Image 
-Ubuntu 14.10
+Ubuntu 26.04
 
